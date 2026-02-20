@@ -11,7 +11,7 @@
 <details>
   <summary><strong>Weekly Meeting Notes</strong></summary>
   
-  * [Jan 07, 2026 - Init](Meeting-2026-02-20)
+  * [Week 0 - Jan 07, 2026](Meeting-2026-02-20)
 
 </details>
 
