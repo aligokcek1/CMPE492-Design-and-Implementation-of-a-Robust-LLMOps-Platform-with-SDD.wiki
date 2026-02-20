@@ -12,6 +12,6 @@
 
 
 ### 🎯 Action Items & Next Steps
-- [ ] [Watch the Neural Networks video course of 3Blue1Brown](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/issues/3)
-- [ ] [Conduct research on vLLM](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/issues/4)
+- [x] [Watch the Neural Networks video course of 3Blue1Brown](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/issues/3)
+- [x] [Conduct research on vLLM](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/issues/4)
 - [ ] Conduct research on TFOT and SGLang
