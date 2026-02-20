@@ -1,1 +1,23 @@
-1. init
+### 🏠 Home
+* [Welcome](Home)
+* [About the Project](About)
+* [Roadmap](Roadmap)
+
+---
+
+### 📅 Meeting Notes
+
+<details>
+  <summary><strong>Weekly Meeting Notes</strong> <em></em></summary>
+  * [Jan 07, 2026 - Init](Meeting-2026-02-20)
+  
+
+</details>
+
+---
+
+### 🔗 Useful Links
+* [Main Repository](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform)
+* [vLLM paper](https://arxiv.org/pdf/2309.06180)
+* [vLLM repo](https://github.com/vllm-project/vllm)
+* [SGLang repo](https://github.com/sgl-project/sglang)
