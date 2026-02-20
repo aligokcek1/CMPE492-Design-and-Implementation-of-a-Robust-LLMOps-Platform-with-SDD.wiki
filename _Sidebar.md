@@ -6,11 +6,12 @@
 ---
 
 ### 📅 Meeting Notes
+* [📝 Meeting Notes Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-template)
 
 <details>
-  <summary><strong>Weekly Meeting Notes</strong> <em></em></summary>
-  * [Jan 07, 2026 - Init](Meeting-2026-02-20)
+  <summary><strong>Weekly Meeting Notes</strong></summary>
   
+  * [Jan 07, 2026 - Init](Meeting-2026-02-20)
 
 </details>
 
