@@ -15,6 +15,16 @@
 
 </details>
 
+### 📝 Meeting Agendas
+<details>
+  <summary><strong>Weekly Meeting Agendas</strong></summary>
+  
+  * [Week 3 - Feb 23, 2026](
+https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/1.-Meeting-agenda-(23.02.2026))
+
+</details>
+
+
 ---
 
 ### 🔗 Useful Links
