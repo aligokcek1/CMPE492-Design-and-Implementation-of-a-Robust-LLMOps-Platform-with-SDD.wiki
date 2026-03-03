@@ -37,3 +37,4 @@ https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMO
 * [Spec-kit by GitHub](https://github.com/github/spec-kit)
 * [BMAD method repo](https://github.com/bmad-code-org/BMAD-METHOD)
 * [Good prompt example from Spotify's HONK](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
+* [BMAD vs Spec-kit vs Open-Spec](https://www.youtube.com/watch?v=sGYvGUkerA0)
