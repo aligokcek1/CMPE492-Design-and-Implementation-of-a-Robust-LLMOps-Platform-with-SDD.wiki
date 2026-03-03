@@ -33,3 +33,6 @@ https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMO
 * [vLLM paper](https://arxiv.org/pdf/2309.06180)
 * [vLLM repo](https://github.com/vllm-project/vllm)
 * [SGLang repo](https://github.com/sgl-project/sglang)
+* [Spec Driven Development](https://danielsogl.medium.com/spec-driven-development-sdd-the-evolution-beyond-vibe-coding-1e431ae7d47b)
+* [Spec-kit by GitHub](https://github.com/github/spec-kit)
+* [BMAD method repo](https://github.com/bmad-code-org/BMAD-METHOD)
