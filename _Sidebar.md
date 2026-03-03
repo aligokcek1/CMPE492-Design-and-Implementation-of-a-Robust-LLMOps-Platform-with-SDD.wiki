@@ -17,6 +17,9 @@
 </details>
 
 ### 📝 Meeting Agendas
+
+* [📝 Meeting Agendas Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-agenda-template
+)
 <details>
   <summary><strong>Weekly Meeting Agendas</strong></summary>
   
