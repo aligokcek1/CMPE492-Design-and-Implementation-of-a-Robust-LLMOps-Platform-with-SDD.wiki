@@ -6,8 +6,6 @@
 ---
 
 ### 📅 Meeting Notes
-* [📝 Meeting Notes Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-template)
-
 <details>
   <summary><strong>Weekly Meeting Notes</strong></summary>
   
@@ -16,19 +14,20 @@
 
 </details>
 
+* [📝 Meeting Notes Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-template)
+
 ### 📝 Meeting Agendas
 
-* [📝 Meeting Agendas Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-agenda-template
-)
 <details>
   <summary><strong>Weekly Meeting Agendas</strong></summary>
   
   * [Week 4 - Mar 03, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/1.-Meeting-agenda-(03.03.2026))
   * [Week 5 - Mar 10, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/2.-Meeting-agenda-(10.03.2026))
 
-
 </details>
 
+* [📝 Meeting Agendas Template](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Weekly-meeting-agenda-template
+)
 
 ---
 
