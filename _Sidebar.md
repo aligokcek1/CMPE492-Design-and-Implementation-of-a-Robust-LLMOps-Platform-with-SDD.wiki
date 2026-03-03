@@ -36,3 +36,4 @@ https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMO
 * [Spec Driven Development](https://danielsogl.medium.com/spec-driven-development-sdd-the-evolution-beyond-vibe-coding-1e431ae7d47b)
 * [Spec-kit by GitHub](https://github.com/github/spec-kit)
 * [BMAD method repo](https://github.com/bmad-code-org/BMAD-METHOD)
+* [Good prompt example from Spotify's HONK](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
