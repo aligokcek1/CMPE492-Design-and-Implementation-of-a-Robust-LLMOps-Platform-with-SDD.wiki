@@ -12,6 +12,7 @@
   <summary><strong>Weekly Meeting Notes</strong></summary>
   
   * [Week 0 (initial) - Jan 07, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Week-0-(init)-‐-07.02.2026)
+  * [Week 4 - Mar 03, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Week-4-‐-03.03.2026)
 
 </details>
 
