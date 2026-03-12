@@ -13,6 +13,7 @@
 * What configurations does it have and allow us to change?
 * What is the relationship between the input and output?
 * Does it have something like agent.md file?
+* What happens when we change the model in the middle of the flow?
 
 ### 🎯 Action Items & Next Steps
 - [ ] **Deep dive** into Spec-kit and answer these questions.
