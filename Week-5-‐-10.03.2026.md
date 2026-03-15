@@ -8,7 +8,7 @@
 
 ### 🚧 Blockers & Discussion Points
 * Are the steps of Spec-kit mandatory? Can we add/remove steps optionally? e.g. inserting a test step.
-* Is it work agentic basis? Does it create sub-agents?
+* Does it work agentic basis? Does it create sub-agents?
 * What if Spec-kit minus Cursor mean? What does Spec-kit really do? without Cursor?
 * What configurations does it have and allow us to change?
 * What is the relationship between the input and output?
