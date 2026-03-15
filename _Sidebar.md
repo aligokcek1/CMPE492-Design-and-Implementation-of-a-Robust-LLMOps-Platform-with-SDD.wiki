@@ -23,6 +23,9 @@
   
   * [Week 4 - Mar 03, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/1.-Meeting-agenda-(03.03.2026))
   * [Week 5 - Mar 10, 2026](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/2.-Meeting-agenda-(10.03.2026))
+  * [Week 6 - Mar 17, 2026 - Spec-Kit Report](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/3.-Meeting-agenda-‐-Spec‐Kit-Report-(17.03.2025))
+
+
 
 </details>
 
@@ -41,3 +44,4 @@
 * [BMAD method repo](https://github.com/bmad-code-org/BMAD-METHOD)
 * [Good prompt example from Spotify's HONK](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
 * [BMAD vs Spec-kit vs Open-Spec](https://www.youtube.com/watch?v=sGYvGUkerA0)
+* [Spec-Kit Report](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/3.-Meeting-agenda-‐-Spec‐Kit-Report-(17.03.2025))
