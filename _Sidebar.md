@@ -44,6 +44,6 @@
 * [BMAD method repo](https://github.com/bmad-code-org/BMAD-METHOD)
 * [Good prompt example from Spotify's HONK](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2)
 * [BMAD vs Spec-kit vs Open-Spec](https://www.youtube.com/watch?v=sGYvGUkerA0)
-* [Spec-Kit Report](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/3.-Meeting-agenda-‐-Spec‐Kit-Report-(17.03.2025))
+* [Spec-Kit Report](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/3.-Meeting-agenda-‐-Spec‐Kit-Report-(17.03.2026))
 * [SDD detailed breakdown - constitution articles](https://github.com/github/spec-kit/blob/main/spec-driven.md)
 * [Claude Code Team - Leaked Rules](https://github.com/aligokcek1/CMPE492-Design-and-Implementation-of-a-Robust-LLMOps-Platform/wiki/Claude-Code-Team-Leaked-Rules)
